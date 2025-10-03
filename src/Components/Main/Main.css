@@ -1,0 +1,65 @@
+/* Fade-in animation for send icon */
+.send-fade {
+    opacity: 0;
+    animation: sendFadeIn 1.7s forwards;
+}
+
+@keyframes sendFadeIn {
+    from { opacity: 0; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1); }
+}
+.result::-webkit-scrollbar{
+    display: none;
+}
+.loader{
+    /* width: 100%; */
+    border-radius: 4px;
+    border: none;
+    background-color: #f6f7f8;
+    background: linear-gradient(to right , #9ed7ff,#ffffff,#9ed7ff);
+    background-size: 800px 50px;
+    background-position: 0 0;
+    height: 20px;
+    animation: loadingBar 1.5s linear infinite;
+}
+@keyframes loadingBar{
+    0%{
+        background-position: -800px 0;
+    }
+    100%{
+        background-position: 800px 0;
+    }   
+}
+@media (max-width:600px){
+    .main-bottom {
+        position: static !important;
+        left: auto !important;
+        right: auto !important;
+        bottom: auto !important;
+        width: 100% !important;
+        flex-direction: column !important;
+        padding: 0.5rem 0.5rem !important;
+        box-sizing: border-box;
+        background: #fff;
+    }
+    .main-bottom > div {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        gap: 0.5rem !important;
+        width: 100% !important;
+        padding: 0.5rem !important;
+        margin-bottom: 0.5rem !important;
+    }
+    .main-bottom input {
+        flex: 1 1 auto !important;
+        width: auto !important;
+        font-size: 1rem !important;
+        padding: 0.5rem !important;
+        margin-bottom: 0 !important;
+    }
+    .main-bottom img {
+        width: 24px !important;
+        margin: 0 0.25rem !important;
+    }
+}

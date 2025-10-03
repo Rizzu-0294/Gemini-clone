@@ -1,0 +1,28 @@
+.sidebar{
+    padding: 25px 15px;
+}
+.addicon{
+    padding: 5px;
+
+}
+.recent-title{
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.sidebar-fade{
+    animation: fadeIn 1.5s;
+}
+@keyframes fadeIn{
+    0%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 1;
+    }
+}
+
+@media (max-width:600px){
+    .sidebar{
+        display: none;
+    }
+}
